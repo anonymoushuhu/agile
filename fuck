@@ -1,0 +1,13 @@
+def add(a, b):
+    """Simple function that adds two numbers."""
+    return a + b
+
+
+def greet(name):
+    """Simple function that returns a greeting."""
+    return f"Hello, {name}!"
+
+
+if __name__ == "__main__":
+    print(add(5, 3))
+    print(greet("World"))
